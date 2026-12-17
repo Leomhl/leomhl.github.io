@@ -6064,6 +6064,7 @@
       "resumo": "Suporte com corpo de gato estilizado (low poly) que carrega a garrafa de vinho nas costas.",
       "paraQueServe": "Suporte com corpo de gato em facetas (estilo low poly), com a garrafa de vinho encaixada deitada sobre o lombo — decoração de bar ou adega pra quem curte gato.",
       "descricao": "O corpo facetado do gato tem um encaixe no lombo que recebe a garrafa deitada; as quatro patas dão estabilidade e a peça fica firme mesmo com a garrafa cheia.",
+      "preco": 94.99,
       "detalhes": [
         "Corpo de gato em facetas (low poly)",
         "Encaixe no lombo pra garrafa deitada",
@@ -6103,7 +6104,6 @@
           "valor": "As cores podem variar levemente de tom em comparação com as fotos"
         }
       ],
-      "preco": 44.99,
       "fotos": [
         "fotos/suporte-vinho-gato/01.jpg",
         "fotos/suporte-vinho-gato/02.jpg",
@@ -6557,7 +6557,7 @@
       "categoria": "natal",
       "edicaoLimitada": true,
       "resumo": "Anjo decorativo de Natal, peça única pra mesa ou prateleira.",
-      "paraQueServe": "Enfeite de Natal pra apoiar na mesa, prateleira ou embaixo da árvore — um anjo em volume, pronto pra compor a decoração natalina.",
+      "paraQueServe": "Enfeite de Natal pra apoiar na mesa, prateleira ou embaixo da árvore: um anjo em volume, pronto pra compor a decoração natalina.",
       "descricao": "Peça em volume no formato de um anjo, acabamento liso, feita pra ficar em pé sozinha sobre uma superfície plana.",
       "detalhes": [
         "Peça decorativa em volume",
@@ -6618,7 +6618,7 @@
       "categoria": "natal",
       "edicaoLimitada": true,
       "resumo": "Silhueta de árvore de Natal pra encaixar no canto da porta.",
-      "paraQueServe": "Decoração de Natal pra pendurar no canto da porta, imitando uma árvore encostada ali — enfeite plano, sem ocupar espaço de chão.",
+      "paraQueServe": "Decoração de Natal pra pendurar no canto da porta, imitando uma árvore encostada ali: enfeite plano, sem ocupar espaço de chão.",
       "descricao": "Peça plana no contorno de uma árvore de Natal, feita pra pendurar no canto da porta como se fosse uma arvorezinha encostada.",
       "detalhes": [
         "Peça plana (silhueta), pendurada no canto da porta",
